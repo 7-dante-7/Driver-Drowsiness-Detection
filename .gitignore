@@ -1,0 +1,41 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Log files
+*.log
+drowsiness_detection.log
+drowsiness_log.csv
+
+# Virtual environment
+venv/
+env/
+.env
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# Model outputs (optional - comment out if you want to track outputs)
+*_analysis_report.json
+*_analyzed.*
+demo_output_*
+
+# Large files that might be regenerated
+# Uncomment if you want to exclude the model file from git
+# shape_predictor_68_face_landmarks.dat
+
+# Test files (if you add real test images/videos later)
+test_images/
+test_videos/

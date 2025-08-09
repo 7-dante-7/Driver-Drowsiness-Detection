@@ -1,0 +1,46 @@
+{
+    "detection": {
+        "ear_thresholds": {
+            "awake": 0.30066865985028673,
+            "drowsy": 0.2606686598502867,
+            "sleeping": 0.19
+        },
+        "frame_thresholds": {
+            "awake": 3,
+            "drowsy": 15,
+            "sleeping": 20
+        },
+        "lighting_threshold": 50,
+        "face_confidence_threshold": 0.5
+    },
+    "camera": {
+        "default_index": 0,
+        "width": 640,
+        "height": 480,
+        "fps": 30
+    },
+    "alerts": {
+        "audio_enabled": true,
+        "visual_enabled": true,
+        "alert_sound_file": "alert.wav",
+        "vibration_enabled": false,
+        "alert_cooldown": 5.0
+    },
+    "performance": {
+        "frame_skip": 2,
+        "max_faces": 3,
+        "show_landmarks": true,
+        "show_debug_info": true
+    },
+    "logging": {
+        "enabled": true,
+        "log_file": "drowsiness_log.csv",
+        "log_level": "INFO",
+        "save_screenshots": false
+    },
+    "calibration": {
+        "auto_calibrate": true,
+        "calibration_frames": 100,
+        "baseline_adjustment": 0.02
+    }
+}
